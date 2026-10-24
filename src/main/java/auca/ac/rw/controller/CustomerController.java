@@ -13,6 +13,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import auca.ac.rw.domain.Customer;
 import auca.ac.rw.service.CustomerService;
@@ -80,5 +81,15 @@ public class CustomerController {
         } else {
             return new ResponseEntity<>(response, HttpStatus.OK);
         }
+    }
+
+    @GetMapping("/by-last-name")
+    public ResponseEntity<List<Customer>> getCustomersByLastName(
+            @RequestParam String lastName) {
+
+        List<Customer> customers =
+                customerService.getCustomersByLastName(lastName);
+
+        return new ResponseEntity<>(customers, HttpStatus.OK);
     }
 }

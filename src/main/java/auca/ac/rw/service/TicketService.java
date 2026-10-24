@@ -1,11 +1,13 @@
 package auca.ac.rw.service;
 
+import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import auca.ac.rw.domain.Ticket;
+import auca.ac.rw.domain.TicketStatus;
 import auca.ac.rw.repository.TicketRepository;
 
 @Service
@@ -58,5 +60,15 @@ public class TicketService {
 
         ticketRepository.delete(existingTicket.get());
         return "Ticket deleted successfully";
+    }
+
+    public List<Ticket> getTicketsByStatus(TicketStatus status) {
+        return ticketRepository.findByStatusOrderByOpenedDateAsc(status);
+    }
+    public List<Ticket> getTicketsBetweenDates(
+            LocalDate start, LocalDate end) {
+
+        return ticketRepository
+                .findByOpenedDateBetweenOrderByOpenedDateAsc(start, end);
     }
 }

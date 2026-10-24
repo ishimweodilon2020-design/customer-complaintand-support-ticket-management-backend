@@ -58,4 +58,9 @@ public class CustomerService {
         customerRepository.delete(existingCustomer.get());
         return "Customer deleted successfully";
     }
+    
+    public List<Customer> getCustomersByLastName(String lastName) {
+        return customerRepository
+                .findByLastNameIgnoreCaseOrderByFirstNameAsc(lastName);
+    }
 }

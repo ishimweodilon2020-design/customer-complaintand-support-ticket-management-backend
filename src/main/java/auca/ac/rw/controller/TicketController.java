@@ -1,5 +1,6 @@
 package auca.ac.rw.controller;
 
+import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -13,8 +14,10 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import auca.ac.rw.domain.Ticket;
+import auca.ac.rw.domain.TicketStatus;
 import auca.ac.rw.service.TicketService;
 
 @RestController
@@ -80,5 +83,27 @@ public class TicketController {
         } else {
             return new ResponseEntity<>(response, HttpStatus.OK);
         }
+    }
+
+    @GetMapping("/by-status")
+    public ResponseEntity<List<Ticket>> getTicketsByStatus(
+            @RequestParam TicketStatus status) {
+
+        List<Ticket> tickets = ticketService.getTicketsByStatus(status);
+
+        return new ResponseEntity<>(tickets, HttpStatus.OK);
+    }
+    @GetMapping("/between")
+    public ResponseEntity<List<Ticket>> getTicketsBetweenDates(
+            @RequestParam String start,
+            @RequestParam String end) {
+
+        LocalDate startDate = LocalDate.parse(start);
+        LocalDate endDate = LocalDate.parse(end);
+
+        List<Ticket> tickets =
+                ticketService.getTicketsBetweenDates(startDate, endDate);
+
+        return new ResponseEntity<>(tickets, HttpStatus.OK);
     }
 }
