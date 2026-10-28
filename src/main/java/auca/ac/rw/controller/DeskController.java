@@ -75,4 +75,11 @@ public class DeskController {
             return new ResponseEntity<>(response, HttpStatus.OK);
         }
     }
+
+    @GetMapping("/free")
+    public ResponseEntity<List<Desk>> getFreeDesks() {
+        List<Desk> desks = deskService.getFreeDesks();
+
+        return new ResponseEntity<>(desks, HttpStatus.OK);
+    }
 }

@@ -53,4 +53,8 @@ public class SupportAreaService {
         supportAreaRepository.delete(existingSupportArea.get());
         return "Support area deleted successfully";
     }
+
+    public List<SupportArea> getUnusedSupportAreas() {
+        return supportAreaRepository.findUnusedSupportAreas();
+    }
 }

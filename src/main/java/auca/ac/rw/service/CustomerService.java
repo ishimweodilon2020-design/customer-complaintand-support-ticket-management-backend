@@ -7,12 +7,16 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import auca.ac.rw.domain.Customer;
 import auca.ac.rw.repository.CustomerRepository;
+import auca.ac.rw.repository.SupportAgentRepository;
 
 @Service
 public class CustomerService {
 
     @Autowired
     private CustomerRepository customerRepository;
+
+    @Autowired
+    private SupportAgentRepository supportAgentRepository;
 
     public String saveCustomer(Customer customer) {
         customerRepository.save(customer);
@@ -58,9 +62,24 @@ public class CustomerService {
         customerRepository.delete(existingCustomer.get());
         return "Customer deleted successfully";
     }
-    
+
     public List<Customer> getCustomersByLastName(String lastName) {
         return customerRepository
                 .findByLastNameIgnoreCaseOrderByFirstNameAsc(lastName);
+    }
+
+    public String checkSupportAgentExists(UUID supportAgentId) {
+        if (supportAgentRepository.existsById(supportAgentId)) {
+            return "Support agent exists";
+        } else {
+            return "The support agent with that id does not exist";
+        }
+    }
+
+    public List<Customer> getCustomersBySupportAgent(
+            UUID supportAgentId) {
+
+        return customerRepository
+                .findCustomersBySupportAgentId(supportAgentId);
     }
 }

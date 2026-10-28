@@ -60,4 +60,8 @@ public class SupportAgentService {
         supportAgentRepository.delete(existingSupportAgent.get());
         return "Support agent deleted successfully";
     }
+
+    public List<SupportAgent> getSupportAgentsBySupportArea(String name) {
+        return supportAgentRepository.findBySupportAreaName(name);
+    }
 }

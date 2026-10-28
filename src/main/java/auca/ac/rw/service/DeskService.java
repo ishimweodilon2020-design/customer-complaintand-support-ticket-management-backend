@@ -35,6 +35,7 @@ public class DeskService {
         }
 
         Desk updatedDesk = existingDesk.get();
+
         updatedDesk.setDeskNumber(desk.getDeskNumber());
         updatedDesk.setName(desk.getName());
 
@@ -51,5 +52,9 @@ public class DeskService {
 
         deskRepository.delete(existingDesk.get());
         return "Desk deleted successfully";
+    }
+
+    public List<Desk> getFreeDesks() {
+        return deskRepository.findFreeDesks();
     }
 }

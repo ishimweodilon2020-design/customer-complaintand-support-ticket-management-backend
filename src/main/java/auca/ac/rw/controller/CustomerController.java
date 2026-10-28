@@ -92,4 +92,22 @@ public class CustomerController {
 
         return new ResponseEntity<>(customers, HttpStatus.OK);
     }
+    @GetMapping("/of-support-agent/{supportAgentId}")
+    public ResponseEntity<?> getCustomersBySupportAgent(
+            @PathVariable UUID supportAgentId) {
+
+        String response =
+                customerService.checkSupportAgentExists(supportAgentId);
+
+        if (response.equals(
+                "The support agent with that id does not exist")) {
+            return new ResponseEntity<>(response, HttpStatus.NOT_FOUND);
+        } else {
+            List<Customer> customers =
+                    customerService.getCustomersBySupportAgent(
+                            supportAgentId);
+
+            return new ResponseEntity<>(customers, HttpStatus.OK);
+        }
+    }
 }

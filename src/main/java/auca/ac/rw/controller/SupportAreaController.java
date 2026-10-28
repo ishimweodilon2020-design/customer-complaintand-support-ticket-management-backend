@@ -35,7 +35,6 @@ public class SupportAreaController {
 
     @GetMapping("/all")
     public ResponseEntity<List<SupportArea>> getAllSupportAreas() {
-
         List<SupportArea> supportAreas =
                 supportAreaService.getAllSupportAreas();
 
@@ -87,5 +86,13 @@ public class SupportAreaController {
         } else {
             return new ResponseEntity<>(response, HttpStatus.OK);
         }
+    }
+
+    @GetMapping("/unused")
+    public ResponseEntity<List<SupportArea>> getUnusedSupportAreas() {
+        List<SupportArea> supportAreas =
+                supportAreaService.getUnusedSupportAreas();
+
+        return new ResponseEntity<>(supportAreas, HttpStatus.OK);
     }
 }

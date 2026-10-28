@@ -13,6 +13,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import auca.ac.rw.domain.SupportAgent;
 import auca.ac.rw.service.SupportAgentService;
@@ -41,7 +42,7 @@ public class SupportAgentController {
 
         return new ResponseEntity<>(supportAgents, HttpStatus.OK);
     }
-
+    
     @GetMapping("/{id}")
     public ResponseEntity<?> getSupportAgentById(
             @PathVariable UUID id) {
@@ -87,5 +88,14 @@ public class SupportAgentController {
         } else {
             return new ResponseEntity<>(response, HttpStatus.OK);
         }
+    }
+    @GetMapping("/by-support-area")
+    public ResponseEntity<List<SupportAgent>> getSupportAgentsBySupportArea(
+            @RequestParam String name) {
+
+        List<SupportAgent> supportAgents =
+                supportAgentService.getSupportAgentsBySupportArea(name);
+
+        return new ResponseEntity<>(supportAgents, HttpStatus.OK);
     }
 }
