@@ -9,6 +9,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PatchMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
@@ -33,7 +34,14 @@ public class TicketController {
 
         String response = ticketService.saveTicket(ticket);
 
-        return new ResponseEntity<>(response, HttpStatus.CREATED);
+        if (response.equals("Ticket date cannot be in the past")) {
+            return new ResponseEntity<>(response, HttpStatus.BAD_REQUEST);
+        } else if (response.equals(
+                "Support agent already has a ticket assigned on that date")) {
+            return new ResponseEntity<>(response, HttpStatus.CONFLICT);
+        } else {
+            return new ResponseEntity<>(response, HttpStatus.CREATED);
+        }
     }
 
     @GetMapping("/all")
@@ -93,6 +101,7 @@ public class TicketController {
 
         return new ResponseEntity<>(tickets, HttpStatus.OK);
     }
+
     @GetMapping("/between")
     public ResponseEntity<List<Ticket>> getTicketsBetweenDates(
             @RequestParam String start,
@@ -105,5 +114,21 @@ public class TicketController {
                 ticketService.getTicketsBetweenDates(startDate, endDate);
 
         return new ResponseEntity<>(tickets, HttpStatus.OK);
+    }
+
+    @PatchMapping("/{id}/status")
+    public ResponseEntity<String> updateTicketStatus(
+            @PathVariable UUID id,
+            @RequestParam TicketStatus status) {
+
+        String response = ticketService.updateTicketStatus(id, status);
+
+        if (response.equals("The ticket with that id does not exist")) {
+            return new ResponseEntity<>(response, HttpStatus.NOT_FOUND);
+        } else if (response.equals("Ticket status updated successfully")) {
+            return new ResponseEntity<>(response, HttpStatus.OK);
+        } else {
+            return new ResponseEntity<>(response, HttpStatus.BAD_REQUEST);
+        }
     }
 }

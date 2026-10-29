@@ -8,6 +8,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PatchMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
@@ -42,7 +43,7 @@ public class SupportAgentController {
 
         return new ResponseEntity<>(supportAgents, HttpStatus.OK);
     }
-    
+
     @GetMapping("/{id}")
     public ResponseEntity<?> getSupportAgentById(
             @PathVariable UUID id) {
@@ -89,6 +90,7 @@ public class SupportAgentController {
             return new ResponseEntity<>(response, HttpStatus.OK);
         }
     }
+
     @GetMapping("/by-support-area")
     public ResponseEntity<List<SupportAgent>> getSupportAgentsBySupportArea(
             @RequestParam String name) {
@@ -97,5 +99,47 @@ public class SupportAgentController {
                 supportAgentService.getSupportAgentsBySupportArea(name);
 
         return new ResponseEntity<>(supportAgents, HttpStatus.OK);
+    }
+
+    @PutMapping("/{supportAgentId}/support-areas/{supportAreaId}")
+    public ResponseEntity<String> addSupportArea(
+            @PathVariable UUID supportAgentId,
+            @PathVariable UUID supportAreaId) {
+
+        String response = supportAgentService.addSupportArea(
+                supportAgentId, supportAreaId);
+
+        if (response.equals(
+                "The support agent with that id does not exist")
+                || response.equals("That support area does not exist")) {
+            return new ResponseEntity<>(response, HttpStatus.NOT_FOUND);
+        } else if (response.equals(
+                "The support agent already has that support area")) {
+            return new ResponseEntity<>(response, HttpStatus.CONFLICT);
+        } else {
+            return new ResponseEntity<>(response, HttpStatus.OK);
+        }
+    }
+
+
+    @PatchMapping("/{supportAgentId}/desk")
+    public ResponseEntity<String> changeDesk(
+            @PathVariable UUID supportAgentId,
+            @RequestParam int deskNumber) {
+
+        String response =
+                supportAgentService.changeDesk(supportAgentId, deskNumber);
+
+        if (response.equals(
+                "The support agent with that id does not exist")
+                || response.equals(
+                "The desk with that deskNumber does not exist")) {
+            return new ResponseEntity<>(response, HttpStatus.NOT_FOUND);
+        } else if (response.equals(
+                "That desk is taken by another support agent")) {
+            return new ResponseEntity<>(response, HttpStatus.CONFLICT);
+        } else {
+            return new ResponseEntity<>(response, HttpStatus.OK);
+        }
     }
 }

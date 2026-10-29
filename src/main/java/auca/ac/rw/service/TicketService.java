@@ -17,6 +17,22 @@ public class TicketService {
     private TicketRepository ticketRepository;
 
     public String saveTicket(Ticket ticket) {
+        if (ticket.getOpenedDate().isBefore(LocalDate.now())) {
+            return "Ticket date cannot be in the past";
+        }
+
+        boolean conflict =
+                ticketRepository.existsBySupportAgentAndOpenedDateAndStatusNot(
+                        ticket.getSupportAgent(),
+                        ticket.getOpenedDate(),
+                        TicketStatus.DISMISSED);
+
+        if (conflict) {
+            return "Support agent already has a ticket assigned on that date";
+        }
+
+        ticket.setStatus(TicketStatus.OPEN);
+
         ticketRepository.save(ticket);
         return "Ticket saved successfully";
     }
@@ -40,7 +56,6 @@ public class TicketService {
         Ticket updatedTicket = existingTicket.get();
 
         updatedTicket.setOpenedDate(ticket.getOpenedDate());
-        updatedTicket.setStatus(ticket.getStatus());
         updatedTicket.setSubject(ticket.getSubject());
         updatedTicket.setPriority(ticket.getPriority());
         updatedTicket.setCustomer(ticket.getCustomer());
@@ -65,10 +80,41 @@ public class TicketService {
     public List<Ticket> getTicketsByStatus(TicketStatus status) {
         return ticketRepository.findByStatusOrderByOpenedDateAsc(status);
     }
+
     public List<Ticket> getTicketsBetweenDates(
             LocalDate start, LocalDate end) {
 
         return ticketRepository
                 .findByOpenedDateBetweenOrderByOpenedDateAsc(start, end);
+    }
+
+    public String updateTicketStatus(UUID id, TicketStatus newStatus) {
+        Optional<Ticket> existingTicket =
+                ticketRepository.findById(id);
+
+        if (existingTicket.isEmpty()) {
+            return "The ticket with that id does not exist";
+        }
+
+        Ticket ticket = existingTicket.get();
+        TicketStatus currentStatus = ticket.getStatus();
+
+        boolean allowed =
+                (currentStatus == TicketStatus.OPEN
+                        && (newStatus == TicketStatus.ASSIGNED
+                        || newStatus == TicketStatus.DISMISSED))
+                || (currentStatus == TicketStatus.ASSIGNED
+                        && (newStatus == TicketStatus.RESOLVED
+                        || newStatus == TicketStatus.DISMISSED));
+
+        if (!allowed) {
+            return "Cannot change status from "
+                    + currentStatus + " to " + newStatus;
+        }
+
+        ticket.setStatus(newStatus);
+        ticketRepository.save(ticket);
+
+        return "Ticket status updated successfully";
     }
 }

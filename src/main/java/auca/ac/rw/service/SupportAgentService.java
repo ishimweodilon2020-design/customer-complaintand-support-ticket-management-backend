@@ -5,14 +5,25 @@ import java.util.Optional;
 import java.util.UUID;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+import auca.ac.rw.domain.Desk;
 import auca.ac.rw.domain.SupportAgent;
+import auca.ac.rw.domain.SupportArea;
+import auca.ac.rw.repository.DeskRepository;
 import auca.ac.rw.repository.SupportAgentRepository;
+import auca.ac.rw.repository.SupportAreaRepository;
 
 @Service
 public class SupportAgentService {
 
     @Autowired
     private SupportAgentRepository supportAgentRepository;
+
+    @Autowired
+    private SupportAreaRepository supportAreaRepository;
+
+    @Autowired
+    private DeskRepository deskRepository;
 
     public String saveSupportAgent(SupportAgent supportAgent) {
         supportAgentRepository.save(supportAgent);
@@ -63,5 +74,69 @@ public class SupportAgentService {
 
     public List<SupportAgent> getSupportAgentsBySupportArea(String name) {
         return supportAgentRepository.findBySupportAreaName(name);
+    }
+
+    @Transactional
+    public String addSupportArea(
+            UUID supportAgentId, UUID supportAreaId) {
+
+        Optional<SupportAgent> existingSupportAgent =
+                supportAgentRepository.findById(supportAgentId);
+
+        if (existingSupportAgent.isEmpty()) {
+            return "The support agent with that id does not exist";
+        }
+
+        Optional<SupportArea> existingSupportArea =
+                supportAreaRepository.findById(supportAreaId);
+
+        if (existingSupportArea.isEmpty()) {
+            return "That support area does not exist";
+        }
+
+        SupportAgent supportAgent = existingSupportAgent.get();
+        SupportArea supportArea = existingSupportArea.get();
+
+        if (supportAgent.getSupportAreas().contains(supportArea)) {
+            return "The support agent already has that support area";
+        }
+
+        supportAgent.getSupportAreas().add(supportArea);
+        supportAgentRepository.save(supportAgent);
+
+        return "Support area added to the support agent";
+    }
+
+    @Transactional
+    public String changeDesk(UUID supportAgentId, int deskNumber) {
+        Optional<SupportAgent> existingSupportAgent =
+                supportAgentRepository.findById(supportAgentId);
+
+        if (existingSupportAgent.isEmpty()) {
+            return "The support agent with that id does not exist";
+        }
+
+        Optional<Desk> existingDesk =
+                deskRepository.findByDeskNumber(deskNumber);
+
+        if (existingDesk.isEmpty()) {
+            return "The desk with that deskNumber does not exist";
+        }
+
+        SupportAgent supportAgent = existingSupportAgent.get();
+        Desk newDesk = existingDesk.get();
+        Desk currentDesk = supportAgent.getDesk();
+
+        boolean sameDesk = currentDesk != null
+                && currentDesk.getId().equals(newDesk.getId());
+
+        if (!sameDesk && supportAgentRepository.existsByDesk(newDesk)) {
+            return "That desk is taken by another support agent";
+        }
+
+        supportAgent.setDesk(newDesk);
+        supportAgentRepository.save(supportAgent);
+
+        return "Desk changed successfully";
     }
 }
