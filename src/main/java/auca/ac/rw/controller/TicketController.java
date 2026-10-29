@@ -27,7 +27,6 @@ public class TicketController {
 
     @Autowired
     private TicketService ticketService;
-
     @PostMapping("/save")
     public ResponseEntity<String> saveTicket(
             @RequestBody Ticket ticket) {
@@ -88,6 +87,9 @@ public class TicketController {
 
         if (response.equals("The ticket with that id does not exist")) {
             return new ResponseEntity<>(response, HttpStatus.NOT_FOUND);
+        } else if (response.equals(
+                "That ticket has resolution notes, delete them first")) {
+            return new ResponseEntity<>(response, HttpStatus.CONFLICT);
         } else {
             return new ResponseEntity<>(response, HttpStatus.OK);
         }

@@ -8,6 +8,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import auca.ac.rw.domain.Ticket;
 import auca.ac.rw.domain.TicketStatus;
+import auca.ac.rw.repository.ResolutionNoteRepository;
 import auca.ac.rw.repository.TicketRepository;
 
 @Service
@@ -16,6 +17,8 @@ public class TicketService {
     @Autowired
     private TicketRepository ticketRepository;
 
+    @Autowired
+    private ResolutionNoteRepository resolutionNoteRepository;
     public String saveTicket(Ticket ticket) {
         if (ticket.getOpenedDate().isBefore(LocalDate.now())) {
             return "Ticket date cannot be in the past";
@@ -73,7 +76,13 @@ public class TicketService {
             return "The ticket with that id does not exist";
         }
 
-        ticketRepository.delete(existingTicket.get());
+        Ticket ticket = existingTicket.get();
+
+        if (resolutionNoteRepository.existsByTicket(ticket)) {
+            return "That ticket has resolution notes, delete them first";
+        }
+
+        ticketRepository.delete(ticket);
         return "Ticket deleted successfully";
     }
 
@@ -87,7 +96,6 @@ public class TicketService {
         return ticketRepository
                 .findByOpenedDateBetweenOrderByOpenedDateAsc(start, end);
     }
-
     public String updateTicketStatus(UUID id, TicketStatus newStatus) {
         Optional<Ticket> existingTicket =
                 ticketRepository.findById(id);
