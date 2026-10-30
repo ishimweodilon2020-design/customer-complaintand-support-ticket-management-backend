@@ -17,7 +17,7 @@ public class ResolutionNoteService {
 
     @Autowired
     private ResolutionNoteRepository resolutionNoteRepository;
-
+    
     @Autowired
     private TicketRepository ticketRepository;
 

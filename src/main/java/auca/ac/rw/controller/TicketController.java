@@ -5,6 +5,10 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
@@ -78,7 +82,6 @@ public class TicketController {
             return new ResponseEntity<>(response, HttpStatus.OK);
         }
     }
-
     @DeleteMapping("/delete/{id}")
     public ResponseEntity<String> deleteTicket(
             @PathVariable UUID id) {
@@ -103,6 +106,7 @@ public class TicketController {
 
         return new ResponseEntity<>(tickets, HttpStatus.OK);
     }
+
     @GetMapping("/between")
     public ResponseEntity<List<Ticket>> getTicketsBetweenDates(
             @RequestParam String start,
@@ -148,5 +152,30 @@ public class TicketController {
                 supportAgentId, ticketDate);
 
         return new ResponseEntity<>(response, HttpStatus.OK);
+    }
+    @GetMapping("/page")
+    public ResponseEntity<Page<Ticket>> getTicketsPage(
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "5") int size,
+            @RequestParam(defaultValue = "openedDate,desc") String sort) {
+
+        String[] sortParts = sort.split(",");
+
+        String property = sortParts[0];
+
+        Sort.Direction direction = Sort.Direction.ASC;
+
+        if (sortParts.length > 1) {
+            direction = Sort.Direction.fromString(sortParts[1]);
+        }
+
+        Pageable pageable = PageRequest.of(
+                page,
+                size,
+                Sort.by(direction, property));
+
+        Page<Ticket> tickets = ticketService.getTicketsPage(pageable);
+
+        return new ResponseEntity<>(tickets, HttpStatus.OK);
     }
 }

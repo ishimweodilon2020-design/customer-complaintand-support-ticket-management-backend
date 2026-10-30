@@ -5,6 +5,8 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import auca.ac.rw.domain.Ticket;
@@ -67,6 +69,7 @@ public class TicketService {
         ticketRepository.save(updatedTicket);
         return "Ticket updated successfully";
     }
+
     public String deleteTicket(UUID id) {
         Optional<Ticket> existingTicket =
                 ticketRepository.findById(id);
@@ -87,7 +90,6 @@ public class TicketService {
     public List<Ticket> getTicketsByStatus(TicketStatus status) {
         return ticketRepository.findByStatusOrderByOpenedDateAsc(status);
     }
-
     public List<Ticket> getTicketsBetweenDates(
             LocalDate start, LocalDate end) {
 
@@ -138,5 +140,8 @@ public class TicketService {
                 TicketStatus.RESOLVED);
 
         return count + " tickets cancelled";
+    }
+    public Page<Ticket> getTicketsPage(Pageable pageable) {
+        return ticketRepository.findAll(pageable);
     }
 }

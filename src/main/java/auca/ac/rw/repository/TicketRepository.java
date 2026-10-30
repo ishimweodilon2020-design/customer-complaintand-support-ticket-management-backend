@@ -14,6 +14,7 @@ import auca.ac.rw.domain.TicketStatus;
 public interface TicketRepository extends JpaRepository<Ticket, UUID> {
 
     List<Ticket> findByStatusOrderByOpenedDateAsc(TicketStatus status);
+
     List<Ticket> findByOpenedDateBetweenOrderByOpenedDateAsc(
             LocalDate start, LocalDate end);
 
@@ -23,6 +24,7 @@ public interface TicketRepository extends JpaRepository<Ticket, UUID> {
             TicketStatus status);
     @Query("SELECT t.status, COUNT(t) FROM Ticket t GROUP BY t.status")
     List<Object[]> countTicketsByStatus();
+
     @Modifying(clearAutomatically = true, flushAutomatically = true)
     @Query("UPDATE Ticket t SET t.status = :dismissed "
             + "WHERE t.supportAgent.id = :supportAgentId "
@@ -33,4 +35,6 @@ public interface TicketRepository extends JpaRepository<Ticket, UUID> {
             @Param("date") LocalDate date,
             @Param("dismissed") TicketStatus dismissed,
             @Param("resolved") TicketStatus resolved);
+    long countByOpenedDate(LocalDate openedDate);
+    long countByStatus(TicketStatus status);
 }
