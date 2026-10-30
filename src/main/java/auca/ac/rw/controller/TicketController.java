@@ -103,7 +103,6 @@ public class TicketController {
 
         return new ResponseEntity<>(tickets, HttpStatus.OK);
     }
-
     @GetMapping("/between")
     public ResponseEntity<List<Ticket>> getTicketsBetweenDates(
             @RequestParam String start,
@@ -117,7 +116,6 @@ public class TicketController {
 
         return new ResponseEntity<>(tickets, HttpStatus.OK);
     }
-
     @PatchMapping("/{id}/status")
     public ResponseEntity<String> updateTicketStatus(
             @PathVariable UUID id,
@@ -132,5 +130,23 @@ public class TicketController {
         } else {
             return new ResponseEntity<>(response, HttpStatus.BAD_REQUEST);
         }
+    }
+    @GetMapping("/stats/by-status")
+    public ResponseEntity<List<Object[]>> getTicketCountsByStatus() {
+        List<Object[]> counts = ticketService.getTicketCountsByStatus();
+
+        return new ResponseEntity<>(counts, HttpStatus.OK);
+    }
+    @PatchMapping("/cancel-day")
+    public ResponseEntity<String> cancelTicketsForDay(
+            @RequestParam UUID supportAgentId,
+            @RequestParam String date) {
+
+        LocalDate ticketDate = LocalDate.parse(date);
+
+        String response = ticketService.cancelTicketsForDay(
+                supportAgentId, ticketDate);
+
+        return new ResponseEntity<>(response, HttpStatus.OK);
     }
 }

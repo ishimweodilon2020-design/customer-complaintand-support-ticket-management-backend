@@ -6,6 +6,7 @@ import java.util.Optional;
 import java.util.UUID;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 import auca.ac.rw.domain.Ticket;
 import auca.ac.rw.domain.TicketStatus;
 import auca.ac.rw.repository.ResolutionNoteRepository;
@@ -47,7 +48,6 @@ public class TicketService {
     public Optional<Ticket> getTicketById(UUID id) {
         return ticketRepository.findById(id);
     }
-
     public String updateTicket(UUID id, Ticket ticket) {
         Optional<Ticket> existingTicket =
                 ticketRepository.findById(id);
@@ -67,7 +67,6 @@ public class TicketService {
         ticketRepository.save(updatedTicket);
         return "Ticket updated successfully";
     }
-
     public String deleteTicket(UUID id) {
         Optional<Ticket> existingTicket =
                 ticketRepository.findById(id);
@@ -85,7 +84,6 @@ public class TicketService {
         ticketRepository.delete(ticket);
         return "Ticket deleted successfully";
     }
-
     public List<Ticket> getTicketsByStatus(TicketStatus status) {
         return ticketRepository.findByStatusOrderByOpenedDateAsc(status);
     }
@@ -96,6 +94,7 @@ public class TicketService {
         return ticketRepository
                 .findByOpenedDateBetweenOrderByOpenedDateAsc(start, end);
     }
+
     public String updateTicketStatus(UUID id, TicketStatus newStatus) {
         Optional<Ticket> existingTicket =
                 ticketRepository.findById(id);
@@ -124,5 +123,20 @@ public class TicketService {
         ticketRepository.save(ticket);
 
         return "Ticket status updated successfully";
+    }
+    public List<Object[]> getTicketCountsByStatus() {
+        return ticketRepository.countTicketsByStatus();
+    }
+    @Transactional
+    public String cancelTicketsForDay(
+            UUID supportAgentId, LocalDate date) {
+
+        int count = ticketRepository.cancelTicketsForDay(
+                supportAgentId,
+                date,
+                TicketStatus.DISMISSED,
+                TicketStatus.RESOLVED);
+
+        return count + " tickets cancelled";
     }
 }
