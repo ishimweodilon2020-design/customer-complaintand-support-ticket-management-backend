@@ -1,0 +1,2072 @@
+{
+  "info": {
+    "_postman_id": "f17e3848-e82f-47c2-ae3c-392aedc7ee52",
+    "name": "My Collection",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56686083",
+    "_collection_link": "https://go.postman.co/collection/56686083-f17e3848-e82f-47c2-ae3c-392aedc7ee52?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "clinic_wednesday_27179",
+      "item": [
+        {
+          "name": "save Doctor",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"firstName\":\"Paul\",\"lastName\":\"Kamali\",\"dateOfBirth\":\"1975-12-09\"}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8082/api/patient/delete/3f7995fb-4728-43e7-9438-235d4e79d973",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8082",
+              "path": [
+                "api",
+                "patient",
+                "delete",
+                "3f7995fb-4728-43e7-9438-235d4e79d973"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save Specialization",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save Office",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save Patient",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "save Appointment",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Customer Complaint and Support Ticket Management MidTerm",
+      "item": [
+        {
+          "name": "Part A CRUD",
+          "item": [
+            {
+              "name": "A2 get all support areas",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/support-areas/all",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "support-areas",
+                    "all"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "A2 get all support areas",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/support-areas/all",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "support-areas",
+                        "all"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 16:19:50 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n    \"name\": \"Billing\"\n  },\n  {\n    \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n    \"name\": \"Technical\"\n  },\n  {\n    \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n    \"name\": \"Delivery\"\n  },\n  {\n    \"id\": \"6a5ddb93-8b45-451b-a2fa-765cd133ed42\",\n    \"name\": \"Account\"\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "A2 get all desks",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/desks/all",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "desks",
+                    "all"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "A2 get all desks",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/desks/all",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "desks",
+                        "all"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 16:23:13 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"deskNumber\": 1,\n    \"id\": \"973f464b-77c3-4383-9d5c-e56fd7a6bbc3\",\n    \"name\": \"Desk 1\"\n  },\n  {\n    \"deskNumber\": 2,\n    \"id\": \"df821daf-71c4-4219-a703-959e4d813375\",\n    \"name\": \"Desk 2\"\n  },\n  {\n    \"deskNumber\": 3,\n    \"id\": \"b8b7c16d-c874-4c3c-983c-9767d7b6c3ce\",\n    \"name\": \"Desk 3\"\n  },\n  {\n    \"deskNumber\": 4,\n    \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n    \"name\": \"Desk 4\"\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "A2 get all support agents",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/support-agents/all",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "support-agents",
+                    "all"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "A2 get all support agents",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/support-agents/all",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "support-agents",
+                        "all"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 16:25:30 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"desk\": {\n      \"deskNumber\": 2,\n      \"id\": \"df821daf-71c4-4219-a703-959e4d813375\",\n      \"name\": \"Desk 2\"\n    },\n    \"email\": \"eric@example.com\",\n    \"firstName\": \"Eric\",\n    \"id\": \"a6f6a03e-18d7-4168-a32d-de9adbb6fb72\",\n    \"lastName\": \"Mugisha\",\n    \"supportAreas\": [\n      {\n        \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n        \"name\": \"Billing\"\n      },\n      {\n        \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n        \"name\": \"Delivery\"\n      }\n    ]\n  },\n  {\n    \"desk\": {\n      \"deskNumber\": 3,\n      \"id\": \"b8b7c16d-c874-4c3c-983c-9767d7b6c3ce\",\n      \"name\": \"Desk 3\"\n    },\n    \"email\": \"diane@example.com\",\n    \"firstName\": \"Diane\",\n    \"id\": \"37ef498d-d05d-46ed-b877-8013ec4162df\",\n    \"lastName\": \"Mukamana\",\n    \"supportAreas\": [\n      {\n        \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n        \"name\": \"Technical\"\n      }\n    ]\n  },\n  {\n    \"desk\": {\n      \"deskNumber\": 4,\n      \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n      \"name\": \"Desk 4\"\n    },\n    \"email\": \"alice@example.com\",\n    \"firstName\": \"Alice\",\n    \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n    \"lastName\": \"Uwase\",\n    \"supportAreas\": [\n      {\n        \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n        \"name\": \"Billing\"\n      },\n      {\n        \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n        \"name\": \"Technical\"\n      }\n    ]\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "A2 get all customers",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/customers/all",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "customers",
+                    "all"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "A2 get all customers",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/customers/all",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "customers",
+                        "all"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 16:27:32 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"customerCode\": \"CUS-3310\",\n    \"email\": \"jean@example.com\",\n    \"firstName\": \"Jean\",\n    \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n    \"lastName\": \"Odilon\",\n    \"phone\": \"0781000001\"\n  },\n  {\n    \"customerCode\": \"CUS-3311\",\n    \"email\": \"anne@example.com\",\n    \"firstName\": \"Anne\",\n    \"id\": \"5ea0bb95-496d-45e1-beca-6ce933a14277\",\n    \"lastName\": \"Odilon\",\n    \"phone\": \"0781000002\"\n  },\n  {\n    \"customerCode\": \"CUS-3312\",\n    \"email\": \"patrick@example.com\",\n    \"firstName\": \"Patrick\",\n    \"id\": \"013975f0-6b54-4ae6-8065-db8ad9eae461\",\n    \"lastName\": \"Mugabo\",\n    \"phone\": \"0781000003\"\n  },\n  {\n    \"customerCode\": \"CUS-3313\",\n    \"email\": \"grace@example.com\",\n    \"firstName\": \"Grace\",\n    \"id\": \"cb557883-77c8-4ac3-afbc-f1aa6ee93a06\",\n    \"lastName\": \"Umutoni\",\n    \"phone\": \"0781000004\"\n  },\n  {\n    \"customerCode\": \"CUS-3314\",\n    \"email\": \"david@example.com\",\n    \"firstName\": \"David\",\n    \"id\": \"f10b87bf-ec8e-4f6f-bf87-0520c676fc53\",\n    \"lastName\": \"Niyonzima\",\n    \"phone\": \"0781000005\"\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "A2 get all tickets",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/all",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "all"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "A2 get all tickets",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/all",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "all"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 16:31:25 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"73887b82-c6e9-49ac-9c84-653a1219bb3d\",\n    \"openedDate\": \"2026-10-20\",\n    \"priority\": \"HIGH\",\n    \"status\": \"OPEN\",\n    \"subject\": \"Incorrect invoice amount\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"24e8d8fb-56b3-44ba-8a9f-76ca8b1cf0eb\",\n    \"openedDate\": \"2026-10-20\",\n    \"priority\": \"LOW\",\n    \"status\": \"DISMISSED\",\n    \"subject\": \"Duplicate invoice complaint\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"644782a7-6376-4d99-86a5-e29d4dd24478\",\n    \"openedDate\": \"2026-10-21\",\n    \"priority\": \"HIGH\",\n    \"status\": \"RESOLVED\",\n    \"subject\": \"Invoice corrected and resent\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3311\",\n      \"email\": \"anne@example.com\",\n      \"firstName\": \"Anne\",\n      \"id\": \"5ea0bb95-496d-45e1-beca-6ce933a14277\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000002\"\n    },\n    \"id\": \"d1dfa88e-5aa7-4e75-928e-53d4c9901209\",\n    \"openedDate\": \"2026-10-22\",\n    \"priority\": \"HIGH\",\n    \"status\": \"ASSIGNED\",\n    \"subject\": \"Delivery delayed\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 2,\n        \"id\": \"df821daf-71c4-4219-a703-959e4d813375\",\n        \"name\": \"Desk 2\"\n      },\n      \"email\": \"eric@example.com\",\n      \"firstName\": \"Eric\",\n      \"id\": \"a6f6a03e-18d7-4168-a32d-de9adbb6fb72\",\n      \"lastName\": \"Mugisha\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n          \"name\": \"Delivery\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3312\",\n      \"email\": \"patrick@example.com\",\n      \"firstName\": \"Patrick\",\n      \"id\": \"013975f0-6b54-4ae6-8065-db8ad9eae461\",\n      \"lastName\": \"Mugabo\",\n      \"phone\": \"0781000003\"\n    },\n    \"id\": \"bfdfd604-7709-4136-9ba4-c9b4de1d4947\",\n    \"openedDate\": \"2026-10-23\",\n    \"priority\": \"HIGH\",\n    \"status\": \"RESOLVED\",\n    \"subject\": \"Internet connection restored\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 3,\n        \"id\": \"b8b7c16d-c874-4c3c-983c-9767d7b6c3ce\",\n        \"name\": \"Desk 3\"\n      },\n      \"email\": \"diane@example.com\",\n      \"firstName\": \"Diane\",\n      \"id\": \"37ef498d-d05d-46ed-b877-8013ec4162df\",\n      \"lastName\": \"Mukamana\",\n      \"supportAreas\": [\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3313\",\n      \"email\": \"grace@example.com\",\n      \"firstName\": \"Grace\",\n      \"id\": \"cb557883-77c8-4ac3-afbc-f1aa6ee93a06\",\n      \"lastName\": \"Umutoni\",\n      \"phone\": \"0781000004\"\n    },\n    \"id\": \"bda68a4f-137e-4407-91e1-53d2cff8daba\",\n    \"openedDate\": \"2026-11-02\",\n    \"priority\": \"MEDIUM\",\n    \"status\": \"OPEN\",\n    \"subject\": \"Unable to access online services\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 3,\n        \"id\": \"b8b7c16d-c874-4c3c-983c-9767d7b6c3ce\",\n        \"name\": \"Desk 3\"\n      },\n      \"email\": \"diane@example.com\",\n      \"firstName\": \"Diane\",\n      \"id\": \"37ef498d-d05d-46ed-b877-8013ec4162df\",\n      \"lastName\": \"Mukamana\",\n      \"supportAreas\": [\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3314\",\n      \"email\": \"david@example.com\",\n      \"firstName\": \"David\",\n      \"id\": \"f10b87bf-ec8e-4f6f-bf87-0520c676fc53\",\n      \"lastName\": \"Niyonzima\",\n      \"phone\": \"0781000005\"\n    },\n    \"id\": \"88f4d51b-6fed-4d51-855f-830a51e29e76\",\n    \"openedDate\": \"2026-11-03\",\n    \"priority\": \"HIGH\",\n    \"status\": \"ASSIGNED\",\n    \"subject\": \"Package delivered to wrong address\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 2,\n        \"id\": \"df821daf-71c4-4219-a703-959e4d813375\",\n        \"name\": \"Desk 2\"\n      },\n      \"email\": \"eric@example.com\",\n      \"firstName\": \"Eric\",\n      \"id\": \"a6f6a03e-18d7-4168-a32d-de9adbb6fb72\",\n      \"lastName\": \"Mugisha\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n          \"name\": \"Delivery\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3311\",\n      \"email\": \"anne@example.com\",\n      \"firstName\": \"Anne\",\n      \"id\": \"5ea0bb95-496d-45e1-beca-6ce933a14277\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000002\"\n    },\n    \"id\": \"f849fa0b-fa0f-4863-9bf5-d98355ffbc61\",\n    \"openedDate\": \"2026-11-04\",\n    \"priority\": \"MEDIUM\",\n    \"status\": \"OPEN\",\n    \"subject\": \"Refund not received\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3312\",\n      \"email\": \"patrick@example.com\",\n      \"firstName\": \"Patrick\",\n      \"id\": \"013975f0-6b54-4ae6-8065-db8ad9eae461\",\n      \"lastName\": \"Mugabo\",\n      \"phone\": \"0781000003\"\n    },\n    \"id\": \"23b7888e-20f5-461f-89e5-2b663f9d326b\",\n    \"openedDate\": \"2026-11-05\",\n    \"priority\": \"LOW\",\n    \"status\": \"DISMISSED\",\n    \"subject\": \"Duplicate technical support request\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 3,\n        \"id\": \"b8b7c16d-c874-4c3c-983c-9767d7b6c3ce\",\n        \"name\": \"Desk 3\"\n      },\n      \"email\": \"diane@example.com\",\n      \"firstName\": \"Diane\",\n      \"id\": \"37ef498d-d05d-46ed-b877-8013ec4162df\",\n      \"lastName\": \"Mukamana\",\n      \"supportAreas\": [\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3313\",\n      \"email\": \"grace@example.com\",\n      \"firstName\": \"Grace\",\n      \"id\": \"cb557883-77c8-4ac3-afbc-f1aa6ee93a06\",\n      \"lastName\": \"Umutoni\",\n      \"phone\": \"0781000004\"\n    },\n    \"id\": \"b25eefaa-f68d-4d9d-9cf4-dde179522af6\",\n    \"openedDate\": \"2026-11-06\",\n    \"priority\": \"MEDIUM\",\n    \"status\": \"OPEN\",\n    \"subject\": \"Delivery tracking not updating\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 2,\n        \"id\": \"df821daf-71c4-4219-a703-959e4d813375\",\n        \"name\": \"Desk 2\"\n      },\n      \"email\": \"eric@example.com\",\n      \"firstName\": \"Eric\",\n      \"id\": \"a6f6a03e-18d7-4168-a32d-de9adbb6fb72\",\n      \"lastName\": \"Mugisha\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n          \"name\": \"Delivery\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"f1ad52c1-decd-4a44-b232-21fc0ec37306\",\n    \"openedDate\": \"2026-10-01\",\n    \"priority\": \"LOW\",\n    \"status\": \"RESOLVED\",\n    \"subject\": \"Past date test\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"b6f2633f-186e-4222-9b85-e91a4f4242f6\",\n    \"openedDate\": \"2026-11-10\",\n    \"priority\": \"MEDIUM\",\n    \"status\": \"OPEN\",\n    \"subject\": \"D1 status override test\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "A2 ticket not found",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/00000000-0000-0000-0000-000000000000",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "00000000-0000-0000-0000-000000000000"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "A2 ticket not found",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/00000000-0000-0000-0000-000000000000",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "00000000-0000-0000-0000-000000000000"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/plain;charset=UTF-8"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "38"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 16:34:45 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "The ticket with that id does not exist"
+                }
+              ]
+            },
+            {
+              "name": "A2 create temporary support area",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": ""
+                }
+              },
+              "response": [
+                {
+                  "name": "A2 create temporary support area",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n    \"name\":\"CRUD Demo Area\"\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8082/api/support-areas/all",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "support-areas",
+                        "all"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 16:48:04 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n    \"name\": \"Billing\"\n  },\n  {\n    \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n    \"name\": \"Technical\"\n  },\n  {\n    \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n    \"name\": \"Delivery\"\n  },\n  {\n    \"id\": \"6a5ddb93-8b45-451b-a2fa-765cd133ed42\",\n    \"name\": \"Account\"\n  },\n  {\n    \"id\": \"f0df7ff4-0870-4f74-88fc-5e45c8694b7c\",\n    \"name\": \"CRUD Demo Area\"\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "A2 update temporary support area",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"name\": \"Updated CRUD Demo Area\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/support-areas/all",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "support-areas",
+                    "all"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "A2 update temporary support area",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n  \"name\": \"Updated CRUD Demo Area\"\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8082/api/support-areas/all",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "support-areas",
+                        "all"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 16:59:08 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n    \"name\": \"Billing\"\n  },\n  {\n    \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n    \"name\": \"Technical\"\n  },\n  {\n    \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n    \"name\": \"Delivery\"\n  },\n  {\n    \"id\": \"6a5ddb93-8b45-451b-a2fa-765cd133ed42\",\n    \"name\": \"Account\"\n  },\n  {\n    \"id\": \"f0df7ff4-0870-4f74-88fc-5e45c8694b7c\",\n    \"name\": \"Updated CRUD Demo Area\"\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "A2 delete temporary support area",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/support-areas/delete/f0df7ff4-0870-4f74-88fc-5e45c8694b7c",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "support-areas",
+                    "delete",
+                    "f0df7ff4-0870-4f74-88fc-5e45c8694b7c"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "A2 delete temporary support area",
+                  "originalRequest": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/support-areas/delete/f0df7ff4-0870-4f74-88fc-5e45c8694b7c",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "support-areas",
+                        "delete",
+                        "f0df7ff4-0870-4f74-88fc-5e45c8694b7c"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/plain;charset=UTF-8"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "33"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 17:04:26 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "Support area deleted successfully"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Part B Derived Queries",
+          "item": [
+            {
+              "name": "B1 customers by last name",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/customers/by-last-name?lastName=odilon",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "customers",
+                    "by-last-name"
+                  ],
+                  "query": [
+                    {
+                      "key": "lastName",
+                      "value": "odilon"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "B1 customers by last name",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/customers/by-last-name?lastName=odilon",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "customers",
+                        "by-last-name"
+                      ],
+                      "query": [
+                        {
+                          "key": "lastName",
+                          "value": "odilon"
+                        }
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 17:34:56 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"customerCode\": \"CUS-3311\",\n    \"email\": \"anne@example.com\",\n    \"firstName\": \"Anne\",\n    \"id\": \"5ea0bb95-496d-45e1-beca-6ce933a14277\",\n    \"lastName\": \"Odilon\",\n    \"phone\": \"0781000002\"\n  },\n  {\n    \"customerCode\": \"CUS-3310\",\n    \"email\": \"jean@example.com\",\n    \"firstName\": \"Jean\",\n    \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n    \"lastName\": \"Odilon\",\n    \"phone\": \"0781000001\"\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "Tickets by status",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/by-status?status=OPEN",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "by-status"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "OPEN"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Tickets by status",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/by-status?status=OPEN",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "by-status"
+                      ],
+                      "query": [
+                        {
+                          "key": "status",
+                          "value": "OPEN"
+                        }
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 17:36:39 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"73887b82-c6e9-49ac-9c84-653a1219bb3d\",\n    \"openedDate\": \"2026-10-20\",\n    \"priority\": \"HIGH\",\n    \"status\": \"OPEN\",\n    \"subject\": \"Incorrect invoice amount\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3313\",\n      \"email\": \"grace@example.com\",\n      \"firstName\": \"Grace\",\n      \"id\": \"cb557883-77c8-4ac3-afbc-f1aa6ee93a06\",\n      \"lastName\": \"Umutoni\",\n      \"phone\": \"0781000004\"\n    },\n    \"id\": \"bda68a4f-137e-4407-91e1-53d2cff8daba\",\n    \"openedDate\": \"2026-11-02\",\n    \"priority\": \"MEDIUM\",\n    \"status\": \"OPEN\",\n    \"subject\": \"Unable to access online services\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 3,\n        \"id\": \"b8b7c16d-c874-4c3c-983c-9767d7b6c3ce\",\n        \"name\": \"Desk 3\"\n      },\n      \"email\": \"diane@example.com\",\n      \"firstName\": \"Diane\",\n      \"id\": \"37ef498d-d05d-46ed-b877-8013ec4162df\",\n      \"lastName\": \"Mukamana\",\n      \"supportAreas\": [\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3311\",\n      \"email\": \"anne@example.com\",\n      \"firstName\": \"Anne\",\n      \"id\": \"5ea0bb95-496d-45e1-beca-6ce933a14277\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000002\"\n    },\n    \"id\": \"f849fa0b-fa0f-4863-9bf5-d98355ffbc61\",\n    \"openedDate\": \"2026-11-04\",\n    \"priority\": \"MEDIUM\",\n    \"status\": \"OPEN\",\n    \"subject\": \"Refund not received\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3313\",\n      \"email\": \"grace@example.com\",\n      \"firstName\": \"Grace\",\n      \"id\": \"cb557883-77c8-4ac3-afbc-f1aa6ee93a06\",\n      \"lastName\": \"Umutoni\",\n      \"phone\": \"0781000004\"\n    },\n    \"id\": \"b25eefaa-f68d-4d9d-9cf4-dde179522af6\",\n    \"openedDate\": \"2026-11-06\",\n    \"priority\": \"MEDIUM\",\n    \"status\": \"OPEN\",\n    \"subject\": \"Delivery tracking not updating\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 2,\n        \"id\": \"df821daf-71c4-4219-a703-959e4d813375\",\n        \"name\": \"Desk 2\"\n      },\n      \"email\": \"eric@example.com\",\n      \"firstName\": \"Eric\",\n      \"id\": \"a6f6a03e-18d7-4168-a32d-de9adbb6fb72\",\n      \"lastName\": \"Mugisha\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n          \"name\": \"Delivery\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"b6f2633f-186e-4222-9b85-e91a4f4242f6\",\n    \"openedDate\": \"2026-11-10\",\n    \"priority\": \"MEDIUM\",\n    \"status\": \"OPEN\",\n    \"subject\": \"D1 status override test\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "Tickets between dates",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/between?start=2026-10-01&end=2026-10-31",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "between"
+                  ],
+                  "query": [
+                    {
+                      "key": "start",
+                      "value": "2026-10-01"
+                    },
+                    {
+                      "key": "end",
+                      "value": "2026-10-31"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "Tickets between dates",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/between?start=2026-10-01&end=2026-10-31",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "between"
+                      ],
+                      "query": [
+                        {
+                          "key": "start",
+                          "value": "2026-10-01"
+                        },
+                        {
+                          "key": "end",
+                          "value": "2026-10-31"
+                        }
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 17:39:26 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"f1ad52c1-decd-4a44-b232-21fc0ec37306\",\n    \"openedDate\": \"2026-10-01\",\n    \"priority\": \"LOW\",\n    \"status\": \"RESOLVED\",\n    \"subject\": \"Past date test\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"73887b82-c6e9-49ac-9c84-653a1219bb3d\",\n    \"openedDate\": \"2026-10-20\",\n    \"priority\": \"HIGH\",\n    \"status\": \"OPEN\",\n    \"subject\": \"Incorrect invoice amount\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"24e8d8fb-56b3-44ba-8a9f-76ca8b1cf0eb\",\n    \"openedDate\": \"2026-10-20\",\n    \"priority\": \"LOW\",\n    \"status\": \"DISMISSED\",\n    \"subject\": \"Duplicate invoice complaint\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3310\",\n      \"email\": \"jean@example.com\",\n      \"firstName\": \"Jean\",\n      \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000001\"\n    },\n    \"id\": \"644782a7-6376-4d99-86a5-e29d4dd24478\",\n    \"openedDate\": \"2026-10-21\",\n    \"priority\": \"HIGH\",\n    \"status\": \"RESOLVED\",\n    \"subject\": \"Invoice corrected and resent\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 4,\n        \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n        \"name\": \"Desk 4\"\n      },\n      \"email\": \"alice@example.com\",\n      \"firstName\": \"Alice\",\n      \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n      \"lastName\": \"Uwase\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3311\",\n      \"email\": \"anne@example.com\",\n      \"firstName\": \"Anne\",\n      \"id\": \"5ea0bb95-496d-45e1-beca-6ce933a14277\",\n      \"lastName\": \"Odilon\",\n      \"phone\": \"0781000002\"\n    },\n    \"id\": \"d1dfa88e-5aa7-4e75-928e-53d4c9901209\",\n    \"openedDate\": \"2026-10-22\",\n    \"priority\": \"HIGH\",\n    \"status\": \"ASSIGNED\",\n    \"subject\": \"Delivery delayed\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 2,\n        \"id\": \"df821daf-71c4-4219-a703-959e4d813375\",\n        \"name\": \"Desk 2\"\n      },\n      \"email\": \"eric@example.com\",\n      \"firstName\": \"Eric\",\n      \"id\": \"a6f6a03e-18d7-4168-a32d-de9adbb6fb72\",\n      \"lastName\": \"Mugisha\",\n      \"supportAreas\": [\n        {\n          \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n          \"name\": \"Billing\"\n        },\n        {\n          \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n          \"name\": \"Delivery\"\n        }\n      ]\n    }\n  },\n  {\n    \"customer\": {\n      \"customerCode\": \"CUS-3312\",\n      \"email\": \"patrick@example.com\",\n      \"firstName\": \"Patrick\",\n      \"id\": \"013975f0-6b54-4ae6-8065-db8ad9eae461\",\n      \"lastName\": \"Mugabo\",\n      \"phone\": \"0781000003\"\n    },\n    \"id\": \"bfdfd604-7709-4136-9ba4-c9b4de1d4947\",\n    \"openedDate\": \"2026-10-23\",\n    \"priority\": \"HIGH\",\n    \"status\": \"RESOLVED\",\n    \"subject\": \"Internet connection restored\",\n    \"supportAgent\": {\n      \"desk\": {\n        \"deskNumber\": 3,\n        \"id\": \"b8b7c16d-c874-4c3c-983c-9767d7b6c3ce\",\n        \"name\": \"Desk 3\"\n      },\n      \"email\": \"diane@example.com\",\n      \"firstName\": \"Diane\",\n      \"id\": \"37ef498d-d05d-46ed-b877-8013ec4162df\",\n      \"lastName\": \"Mukamana\",\n      \"supportAreas\": [\n        {\n          \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n          \"name\": \"Technical\"\n        }\n      ]\n    }\n  }\n]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Part C JPQL Queries",
+          "item": [
+            {
+              "name": "C3 unused support areas",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/support-agents/by-support-area?name=tech",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "support-agents",
+                    "by-support-area"
+                  ],
+                  "query": [
+                    {
+                      "key": "name",
+                      "value": "tech"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "C3 unused support areas",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/support-agents/by-support-area?name=tech",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "support-agents",
+                        "by-support-area"
+                      ],
+                      "query": [
+                        {
+                          "key": "name",
+                          "value": "tech"
+                        }
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 17:43:36 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"desk\": {\n      \"deskNumber\": 3,\n      \"id\": \"b8b7c16d-c874-4c3c-983c-9767d7b6c3ce\",\n      \"name\": \"Desk 3\"\n    },\n    \"email\": \"diane@example.com\",\n    \"firstName\": \"Diane\",\n    \"id\": \"37ef498d-d05d-46ed-b877-8013ec4162df\",\n    \"lastName\": \"Mukamana\",\n    \"supportAreas\": [\n      {\n        \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n        \"name\": \"Technical\"\n      }\n    ]\n  },\n  {\n    \"desk\": {\n      \"deskNumber\": 4,\n      \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n      \"name\": \"Desk 4\"\n    },\n    \"email\": \"alice@example.com\",\n    \"firstName\": \"Alice\",\n    \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n    \"lastName\": \"Uwase\",\n    \"supportAreas\": [\n      {\n        \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n        \"name\": \"Billing\"\n      },\n      {\n        \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n        \"name\": \"Technical\"\n      }\n    ]\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "C2 free desks",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/desks/free",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "desks",
+                    "free"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "C2 free desks",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/desks/free",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "desks",
+                        "free"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 17:45:58 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"deskNumber\": 1,\n    \"id\": \"973f464b-77c3-4383-9d5c-e56fd7a6bbc3\",\n    \"name\": \"Desk 1\"\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "C4 customers of a support agent",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": ""
+                }
+              },
+              "response": [
+                {
+                  "name": "C4 customers of a support agent",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/customers/of-support-agent/d61c6608-00c1-4ef4-8e80-a16aee95c297",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "customers",
+                        "of-support-agent",
+                        "d61c6608-00c1-4ef4-8e80-a16aee95c297"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 17:50:27 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"customerCode\": \"CUS-3311\",\n    \"email\": \"anne@example.com\",\n    \"firstName\": \"Anne\",\n    \"id\": \"5ea0bb95-496d-45e1-beca-6ce933a14277\",\n    \"lastName\": \"Odilon\",\n    \"phone\": \"0781000002\"\n  },\n  {\n    \"customerCode\": \"CUS-3310\",\n    \"email\": \"jean@example.com\",\n    \"firstName\": \"Jean\",\n    \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n    \"lastName\": \"Odilon\",\n    \"phone\": \"0781000001\"\n  }\n]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Part D Business rules",
+          "item": [
+            {
+              "name": "D1 safe ticket saving",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"openedDate\": \"2026-10-01\",\r\n  \"status\": \"RESOLVED\",\r\n  \"subject\": \"Past date test\",\r\n  \"priority\": \"LOW\",\r\n  \"customer\": {\r\n    \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\"\r\n  },\r\n  \"supportAgent\": {\r\n    \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\"\r\n  }\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/save",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "save"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "D1 safe ticket saving",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n  \"openedDate\": \"2026-10-01\",\r\n  \"status\": \"RESOLVED\",\r\n  \"subject\": \"Past date test\",\r\n  \"priority\": \"LOW\",\r\n  \"customer\": {\r\n    \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\"\r\n  },\r\n  \"supportAgent\": {\r\n    \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\"\r\n  }\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/save",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "save"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/plain;charset=UTF-8"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "33"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:12:31 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "close"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "Ticket date cannot be in the past"
+                }
+              ]
+            },
+            {
+              "name": "D2 change ticket status",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/644782a7-6376-4d99-86a5-e29d4dd24478/status?status=OPEN",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "644782a7-6376-4d99-86a5-e29d4dd24478",
+                    "status"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "OPEN"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "D2 change ticket status",
+                  "originalRequest": {
+                    "method": "PATCH",
+                    "header": [],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/644782a7-6376-4d99-86a5-e29d4dd24478/status?status=OPEN",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "644782a7-6376-4d99-86a5-e29d4dd24478",
+                        "status"
+                      ],
+                      "query": [
+                        {
+                          "key": "status",
+                          "value": "OPEN"
+                        }
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/plain;charset=UTF-8"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "42"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:15:40 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "close"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "Cannot change status from RESOLVED to OPEN"
+                }
+              ]
+            },
+            {
+              "name": "D3 add support area to agent",
+              "request": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/support-agents/a6f6a03e-18d7-4168-a32d-de9adbb6fb72/support-areas/e358c6bb-f707-49f2-9bea-cdd86c79c251",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "support-agents",
+                    "a6f6a03e-18d7-4168-a32d-de9adbb6fb72",
+                    "support-areas",
+                    "e358c6bb-f707-49f2-9bea-cdd86c79c251"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "D3 add support area to agent",
+                  "originalRequest": {
+                    "method": "PUT",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/support-agents/a6f6a03e-18d7-4168-a32d-de9adbb6fb72/support-areas/e358c6bb-f707-49f2-9bea-cdd86c79c251",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "support-agents",
+                        "a6f6a03e-18d7-4168-a32d-de9adbb6fb72",
+                        "support-areas",
+                        "e358c6bb-f707-49f2-9bea-cdd86c79c251"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/plain;charset=UTF-8"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "47"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:18:36 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "The support agent already has that support area"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Part E Resolution Notes",
+          "item": [
+            {
+              "name": "E1 save resolution notes",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"rootCause\": \"Wrong invoice amount\",\r\n  \"actionTaken\": \"Invoice corrected and resent to the customer\",\r\n  \"minutesSpent\": 25\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:8082/api/resolution-notes/save?ticketId=644782a7-6376-4d99-86a5-e29d4dd24478",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "resolution-notes",
+                    "save"
+                  ],
+                  "query": [
+                    {
+                      "key": "ticketId",
+                      "value": "644782a7-6376-4d99-86a5-e29d4dd24478"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "E1 save resolution notes",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\r\n  \"rootCause\": \"Wrong invoice amount\",\r\n  \"actionTaken\": \"Invoice corrected and resent to the customer\",\r\n  \"minutesSpent\": 25\r\n}",
+                      "options": {
+                        "raw": {
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "http://localhost:8082/api/resolution-notes/save?ticketId=644782a7-6376-4d99-86a5-e29d4dd24478",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "resolution-notes",
+                        "save"
+                      ],
+                      "query": [
+                        {
+                          "key": "ticketId",
+                          "value": "644782a7-6376-4d99-86a5-e29d4dd24478"
+                        }
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/plain;charset=UTF-8"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "34"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:23:43 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "Resolution note saved successfully"
+                }
+              ]
+            },
+            {
+              "name": "E2 customer resolution history",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/resolution-notes/customer/CUS-3310",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "resolution-notes",
+                    "customer",
+                    "CUS-3310"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "E2 customer resolution history",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/resolution-notes/customer/CUS-3310",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "resolution-notes",
+                        "customer",
+                        "CUS-3310"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:25:47 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  {\n    \"actionTaken\": \"Invoice corrected and resent to the customer\",\n    \"id\": \"74648553-c93a-408a-81b2-30be616e21cf\",\n    \"loggedDate\": \"2026-10-31\",\n    \"minutesSpent\": 25,\n    \"rootCause\": \"Wrong invoice amount\",\n    \"ticket\": {\n      \"customer\": {\n        \"customerCode\": \"CUS-3310\",\n        \"email\": \"jean@example.com\",\n        \"firstName\": \"Jean\",\n        \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n        \"lastName\": \"Odilon\",\n        \"phone\": \"0781000001\"\n      },\n      \"id\": \"644782a7-6376-4d99-86a5-e29d4dd24478\",\n      \"openedDate\": \"2026-10-21\",\n      \"priority\": \"HIGH\",\n      \"status\": \"RESOLVED\",\n      \"subject\": \"Invoice corrected and resent\",\n      \"supportAgent\": {\n        \"desk\": {\n          \"deskNumber\": 4,\n          \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n          \"name\": \"Desk 4\"\n        },\n        \"email\": \"alice@example.com\",\n        \"firstName\": \"Alice\",\n        \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n        \"lastName\": \"Uwase\",\n        \"supportAreas\": [\n          {\n            \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n            \"name\": \"Billing\"\n          },\n          {\n            \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n            \"name\": \"Technical\"\n          }\n        ]\n      }\n    }\n  },\n  {\n    \"actionTaken\": \"Invoice corrected and resent to the customer\",\n    \"id\": \"69b9e2fc-bd03-4f4f-8533-5f4fc13d97fe\",\n    \"loggedDate\": \"2026-10-30\",\n    \"minutesSpent\": 25,\n    \"rootCause\": \"Wrong invoice amount\",\n    \"ticket\": {\n      \"customer\": {\n        \"customerCode\": \"CUS-3310\",\n        \"email\": \"jean@example.com\",\n        \"firstName\": \"Jean\",\n        \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n        \"lastName\": \"Odilon\",\n        \"phone\": \"0781000001\"\n      },\n      \"id\": \"644782a7-6376-4d99-86a5-e29d4dd24478\",\n      \"openedDate\": \"2026-10-21\",\n      \"priority\": \"HIGH\",\n      \"status\": \"RESOLVED\",\n      \"subject\": \"Invoice corrected and resent\",\n      \"supportAgent\": {\n        \"desk\": {\n          \"deskNumber\": 4,\n          \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n          \"name\": \"Desk 4\"\n        },\n        \"email\": \"alice@example.com\",\n        \"firstName\": \"Alice\",\n        \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n        \"lastName\": \"Uwase\",\n        \"supportAreas\": [\n          {\n            \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n            \"name\": \"Billing\"\n          },\n          {\n            \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n            \"name\": \"Technical\"\n          }\n        ]\n      }\n    }\n  }\n]"
+                }
+              ]
+            },
+            {
+              "name": "E3 protect ticket with resolution notes",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/delete/644782a7-6376-4d99-86a5-e29d4dd24478",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "delete",
+                    "644782a7-6376-4d99-86a5-e29d4dd24478"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "E3 protect ticket with resolution notes",
+                  "originalRequest": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/delete/644782a7-6376-4d99-86a5-e29d4dd24478",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "delete",
+                        "644782a7-6376-4d99-86a5-e29d4dd24478"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/plain;charset=UTF-8"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "51"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:27:28 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "That ticket has resolution notes, delete them first"
+                }
+              ]
+            },
+            {
+              "name": "E3 delete resolution note",
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/resolution-notes/delete/74648553-c93a-408a-81b2-30be616e21cf",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "resolution-notes",
+                    "delete",
+                    "74648553-c93a-408a-81b2-30be616e21cf"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "E3 delete resolution note",
+                  "originalRequest": {
+                    "method": "DELETE",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/resolution-notes/delete/74648553-c93a-408a-81b2-30be616e21cf",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "resolution-notes",
+                        "delete",
+                        "74648553-c93a-408a-81b2-30be616e21cf"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/plain;charset=UTF-8"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "36"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:31:54 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "Resolution note deleted successfully"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Part F reports and bulk updates",
+          "item": [
+            {
+              "name": "F1 ticket counts by status",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/stats/by-status",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "stats",
+                    "by-status"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "F1 ticket counts by status",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/stats/by-status",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "stats",
+                        "by-status"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:35:14 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "[\n  [\n    \"RESOLVED\",\n    3\n  ],\n  [\n    \"OPEN\",\n    5\n  ],\n  [\n    \"DISMISSED\",\n    2\n  ],\n  [\n    \"ASSIGNED\",\n    2\n  ]\n]"
+                }
+              ]
+            },
+            {
+              "name": "F2 cancel agent tickets for a day",
+              "request": {
+                "method": "PATCH",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/cancel-day?supportAgentId=d61c6608-00c1-4ef4-8e80-a16aee95c297&date=2026-10-20",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "cancel-day"
+                  ],
+                  "query": [
+                    {
+                      "key": "supportAgentId",
+                      "value": "d61c6608-00c1-4ef4-8e80-a16aee95c297"
+                    },
+                    {
+                      "key": "date",
+                      "value": "2026-10-20"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "F2 cancel agent tickets for a day",
+                  "originalRequest": {
+                    "method": "PATCH",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/cancel-day?supportAgentId=d61c6608-00c1-4ef4-8e80-a16aee95c297&date=2026-10-20",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "cancel-day"
+                      ],
+                      "query": [
+                        {
+                          "key": "supportAgentId",
+                          "value": "d61c6608-00c1-4ef4-8e80-a16aee95c297"
+                        },
+                        {
+                          "key": "date",
+                          "value": "2026-10-20"
+                        }
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "text/plain;charset=UTF-8"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "19"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:38:09 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "2 tickets cancelled"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bonus",
+          "item": [
+            {
+              "name": "bonus dashboard summary",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/dashboard/summary",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "dashboard",
+                    "summary"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "bonus dashboard summary",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/dashboard/summary",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "dashboard",
+                        "summary"
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:40:02 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"customers\": 5,\n  \"supportAgents\": 3,\n  \"freeDesks\": 1,\n  \"ticketsToday\": 0,\n  \"open\": 4,\n  \"resolutionNotes\": 1\n}"
+                }
+              ]
+            },
+            {
+              "name": "bonus ticket pagination",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:8082/api/tickets/page?page=0&size=5&sort=openedDate,desc",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "8082",
+                  "path": [
+                    "api",
+                    "tickets",
+                    "page"
+                  ],
+                  "query": [
+                    {
+                      "key": "page",
+                      "value": "0"
+                    },
+                    {
+                      "key": "size",
+                      "value": "5"
+                    },
+                    {
+                      "key": "sort",
+                      "value": "openedDate,desc"
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "bonus ticket pagination",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:8082/api/tickets/page?page=0&size=5&sort=openedDate,desc",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "8082",
+                      "path": [
+                        "api",
+                        "tickets",
+                        "page"
+                      ],
+                      "query": [
+                        {
+                          "key": "page",
+                          "value": "0"
+                        },
+                        {
+                          "key": "size",
+                          "value": "5"
+                        },
+                        {
+                          "key": "sort",
+                          "value": "openedDate,desc"
+                        }
+                      ]
+                    }
+                  },
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Transfer-Encoding",
+                      "value": "chunked"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 31 Oct 2026 18:42:08 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"content\": [\n    {\n      \"customer\": {\n        \"customerCode\": \"CUS-3310\",\n        \"email\": \"jean@example.com\",\n        \"firstName\": \"Jean\",\n        \"id\": \"8a21601e-f0f7-42c0-b8a3-3e4afbfd9833\",\n        \"lastName\": \"Odilon\",\n        \"phone\": \"0781000001\"\n      },\n      \"id\": \"b6f2633f-186e-4222-9b85-e91a4f4242f6\",\n      \"openedDate\": \"2026-11-10\",\n      \"priority\": \"MEDIUM\",\n      \"status\": \"OPEN\",\n      \"subject\": \"D1 status override test\",\n      \"supportAgent\": {\n        \"desk\": {\n          \"deskNumber\": 4,\n          \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n          \"name\": \"Desk 4\"\n        },\n        \"email\": \"alice@example.com\",\n        \"firstName\": \"Alice\",\n        \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n        \"lastName\": \"Uwase\",\n        \"supportAreas\": [\n          {\n            \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n            \"name\": \"Billing\"\n          },\n          {\n            \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n            \"name\": \"Technical\"\n          }\n        ]\n      }\n    },\n    {\n      \"customer\": {\n        \"customerCode\": \"CUS-3313\",\n        \"email\": \"grace@example.com\",\n        \"firstName\": \"Grace\",\n        \"id\": \"cb557883-77c8-4ac3-afbc-f1aa6ee93a06\",\n        \"lastName\": \"Umutoni\",\n        \"phone\": \"0781000004\"\n      },\n      \"id\": \"b25eefaa-f68d-4d9d-9cf4-dde179522af6\",\n      \"openedDate\": \"2026-11-06\",\n      \"priority\": \"MEDIUM\",\n      \"status\": \"OPEN\",\n      \"subject\": \"Delivery tracking not updating\",\n      \"supportAgent\": {\n        \"desk\": {\n          \"deskNumber\": 2,\n          \"id\": \"df821daf-71c4-4219-a703-959e4d813375\",\n          \"name\": \"Desk 2\"\n        },\n        \"email\": \"eric@example.com\",\n        \"firstName\": \"Eric\",\n        \"id\": \"a6f6a03e-18d7-4168-a32d-de9adbb6fb72\",\n        \"lastName\": \"Mugisha\",\n        \"supportAreas\": [\n          {\n            \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n            \"name\": \"Billing\"\n          },\n          {\n            \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n            \"name\": \"Delivery\"\n          }\n        ]\n      }\n    },\n    {\n      \"customer\": {\n        \"customerCode\": \"CUS-3312\",\n        \"email\": \"patrick@example.com\",\n        \"firstName\": \"Patrick\",\n        \"id\": \"013975f0-6b54-4ae6-8065-db8ad9eae461\",\n        \"lastName\": \"Mugabo\",\n        \"phone\": \"0781000003\"\n      },\n      \"id\": \"23b7888e-20f5-461f-89e5-2b663f9d326b\",\n      \"openedDate\": \"2026-11-05\",\n      \"priority\": \"LOW\",\n      \"status\": \"DISMISSED\",\n      \"subject\": \"Duplicate technical support request\",\n      \"supportAgent\": {\n        \"desk\": {\n          \"deskNumber\": 3,\n          \"id\": \"b8b7c16d-c874-4c3c-983c-9767d7b6c3ce\",\n          \"name\": \"Desk 3\"\n        },\n        \"email\": \"diane@example.com\",\n        \"firstName\": \"Diane\",\n        \"id\": \"37ef498d-d05d-46ed-b877-8013ec4162df\",\n        \"lastName\": \"Mukamana\",\n        \"supportAreas\": [\n          {\n            \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n            \"name\": \"Technical\"\n          }\n        ]\n      }\n    },\n    {\n      \"customer\": {\n        \"customerCode\": \"CUS-3311\",\n        \"email\": \"anne@example.com\",\n        \"firstName\": \"Anne\",\n        \"id\": \"5ea0bb95-496d-45e1-beca-6ce933a14277\",\n        \"lastName\": \"Odilon\",\n        \"phone\": \"0781000002\"\n      },\n      \"id\": \"f849fa0b-fa0f-4863-9bf5-d98355ffbc61\",\n      \"openedDate\": \"2026-11-04\",\n      \"priority\": \"MEDIUM\",\n      \"status\": \"OPEN\",\n      \"subject\": \"Refund not received\",\n      \"supportAgent\": {\n        \"desk\": {\n          \"deskNumber\": 4,\n          \"id\": \"6620aa6d-d938-4b74-b09e-3ded1f907c67\",\n          \"name\": \"Desk 4\"\n        },\n        \"email\": \"alice@example.com\",\n        \"firstName\": \"Alice\",\n        \"id\": \"d61c6608-00c1-4ef4-8e80-a16aee95c297\",\n        \"lastName\": \"Uwase\",\n        \"supportAreas\": [\n          {\n            \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n            \"name\": \"Billing\"\n          },\n          {\n            \"id\": \"cd4eb8de-af6a-4f1d-96f6-84d524ad088b\",\n            \"name\": \"Technical\"\n          }\n        ]\n      }\n    },\n    {\n      \"customer\": {\n        \"customerCode\": \"CUS-3314\",\n        \"email\": \"david@example.com\",\n        \"firstName\": \"David\",\n        \"id\": \"f10b87bf-ec8e-4f6f-bf87-0520c676fc53\",\n        \"lastName\": \"Niyonzima\",\n        \"phone\": \"0781000005\"\n      },\n      \"id\": \"88f4d51b-6fed-4d51-855f-830a51e29e76\",\n      \"openedDate\": \"2026-11-03\",\n      \"priority\": \"HIGH\",\n      \"status\": \"ASSIGNED\",\n      \"subject\": \"Package delivered to wrong address\",\n      \"supportAgent\": {\n        \"desk\": {\n          \"deskNumber\": 2,\n          \"id\": \"df821daf-71c4-4219-a703-959e4d813375\",\n          \"name\": \"Desk 2\"\n        },\n        \"email\": \"eric@example.com\",\n        \"firstName\": \"Eric\",\n        \"id\": \"a6f6a03e-18d7-4168-a32d-de9adbb6fb72\",\n        \"lastName\": \"Mugisha\",\n        \"supportAreas\": [\n          {\n            \"id\": \"e358c6bb-f707-49f2-9bea-cdd86c79c251\",\n            \"name\": \"Billing\"\n          },\n          {\n            \"id\": \"a8061b55-440d-46d0-afd7-4971857d84d6\",\n            \"name\": \"Delivery\"\n          }\n        ]\n      }\n    }\n  ],\n  \"empty\": false,\n  \"first\": true,\n  \"last\": false,\n  \"number\": 0,\n  \"numberOfElements\": 5,\n  \"pageable\": {\n    \"offset\": 0,\n    \"pageNumber\": 0,\n    \"pageSize\": 5,\n    \"paged\": true,\n    \"sort\": {\n      \"empty\": false,\n      \"sorted\": true,\n      \"unsorted\": false\n    },\n    \"unpaged\": false\n  },\n  \"size\": 5,\n  \"sort\": {\n    \"empty\": false,\n    \"sorted\": true,\n    \"unsorted\": false\n  },\n  \"totalElements\": 12,\n  \"totalPages\": 3\n}"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
